@@ -1,0 +1,12 @@
+{
+    "meta": {
+        "module": "orderuync",
+        "uuid": 4059482,
+        "checksum": "lh37ya"
+    },
+    "settings": {
+        "retries": 5,
+        "enabled": false,
+        "mode": "production"
+    }
+}
